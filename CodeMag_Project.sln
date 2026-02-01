@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeMag_Project.WebAPI", "CodeMag_Project.WebAPI\CodeMag_Project.WebAPI.csproj", "{645594EB-0D59-4BB6-A0A3-799C30D0368C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeMag_Project.Domain", "CodeMag_Project.Domain\CodeMag_Project.Domain.csproj", "{0E68CFA5-F739-4AAD-9153-2B985B8A0D05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeMag_Project.Application", "CodeMag_Project.Application\CodeMag_Project.Application.csproj", "{33AF32E1-6028-4A21-A0BA-45FA61C41CD0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeMag_Project.Infrastructure", "CodeMag_Project.Infrastructure\CodeMag_Project.Infrastructure.csproj", "{7B49C211-61E5-4D52-875A-4843B48A124C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeMag_Project.Client", "CodeMag_Project.Client\CodeMag_Project.Client.csproj", "{614D7476-15CF-4BB1-B382-9EE0C574520D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{645594EB-0D59-4BB6-A0A3-799C30D0368C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{645594EB-0D59-4BB6-A0A3-799C30D0368C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{645594EB-0D59-4BB6-A0A3-799C30D0368C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{645594EB-0D59-4BB6-A0A3-799C30D0368C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E68CFA5-F739-4AAD-9153-2B985B8A0D05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E68CFA5-F739-4AAD-9153-2B985B8A0D05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E68CFA5-F739-4AAD-9153-2B985B8A0D05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E68CFA5-F739-4AAD-9153-2B985B8A0D05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33AF32E1-6028-4A21-A0BA-45FA61C41CD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33AF32E1-6028-4A21-A0BA-45FA61C41CD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33AF32E1-6028-4A21-A0BA-45FA61C41CD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33AF32E1-6028-4A21-A0BA-45FA61C41CD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B49C211-61E5-4D52-875A-4843B48A124C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B49C211-61E5-4D52-875A-4843B48A124C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B49C211-61E5-4D52-875A-4843B48A124C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B49C211-61E5-4D52-875A-4843B48A124C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{614D7476-15CF-4BB1-B382-9EE0C574520D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{614D7476-15CF-4BB1-B382-9EE0C574520D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{614D7476-15CF-4BB1-B382-9EE0C574520D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{614D7476-15CF-4BB1-B382-9EE0C574520D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CB72102-7FC3-48E4-82B9-5FE0DA9F53FE}
+	EndGlobalSection
+EndGlobal
